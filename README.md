@@ -328,7 +328,7 @@ CDN request made every "Inquire Now" button silently do nothing.
 
 ---
 
-## Before going live
+## Before going live!
 
 1. Replace the incomplete telephone number (`TODO(phone)`).
 2. Add the CR number (`TODO(contact)`).
